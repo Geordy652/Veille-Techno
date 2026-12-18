@@ -1,4 +1,4 @@
-# Études de cas — Binôme : David + ..............
+# Études de cas — Binôme : David + Geordy
 
 > Les « règles du cours » sont nommées avec le vocabulaire du TP (grille de source, Hype Cycle, radar, push/pull, pièges de l'IA). Si ton cours emploie d'autres intitulés, remplace-les : le raisonnement reste valable.
 

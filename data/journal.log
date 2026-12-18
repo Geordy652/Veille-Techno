@@ -1,0 +1,10 @@
+2026-12-18T11:00:35.814Z [INFO] lancement (tout) : 10 sources, profil de 12 lignes
+2026-12-18T11:01:51.693Z [INFO] lancement (tout) : 10 sources, profil de 12 lignes
+2026-12-18T11:03:25.527Z [INFO] lancement (tout) : 10 sources, profil de 12 lignes
+2026-12-18T11:03:35.660Z [ERREUR] source Hacker News 200+ : Request timed out after 10000ms
+2026-12-18T11:07:01.806Z [INFO] lancement (tout) : 10 sources, profil de 12 lignes
+2026-12-18T11:07:09.691Z [ERREUR] modèle (tri) HTTP 429, nouvel essai dans 8 s
+2026-12-18T11:07:19.106Z [ERREUR] modèle (tri) HTTP 429, nouvel essai dans 18 s
+2026-12-18T11:07:39.281Z [ERREUR] modèle (tri) HTTP 429, nouvel essai dans 17 s
+2026-12-18T11:08:00.000Z [ERREUR] modèle (tri) HTTP 429, nouvel essai dans 12 s
+2026-12-18T11:08:14.330Z [ERREUR] modèle (resume) HTTP 429, nouvel essai dans 14 s

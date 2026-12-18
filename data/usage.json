@@ -1,0 +1,8 @@
+{
+  "appels": 8,
+  "tokensEntree": 12170,
+  "tokensSortie": 7817,
+  "modele": "openai/gpt-oss-120b",
+  "baseUrl": "https://api.groq.com/openai/v1",
+  "date": "2026-12-18T11:08:30.051Z"
+}
