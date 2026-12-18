@@ -1,0 +1,16 @@
+{
+  "joursMax": 7,
+  "extraitMax": 300,
+  "sources": [
+    { "nom": "PostgreSQL News",   "url": "https://www.postgresql.org/news.rss",                       "famille": "officielle",  "interetCommercial": false },
+    { "nom": "Node.js Blog",      "url": "https://nodejs.org/en/feed/blog.xml",                        "famille": "officielle",  "interetCommercial": false },
+    { "nom": "Fastify Releases",  "url": "https://github.com/fastify/fastify/releases.atom",           "famille": "officielle",  "interetCommercial": false },
+    { "nom": "React Blog",        "url": "https://react.dev/rss.xml",                                  "famille": "officielle",  "interetCommercial": false },
+    { "nom": "TypeScript Blog",   "url": "https://devblogs.microsoft.com/typescript/feed/",            "famille": "officielle",  "interetCommercial": false },
+    { "nom": "CERT-FR Avis",      "url": "https://www.cert.ssi.gouv.fr/avis/feed/",                    "famille": "securite",    "interetCommercial": false },
+    { "nom": "Docker Blog",       "url": "https://www.docker.com/blog/feed/",                          "famille": "editeur",     "interetCommercial": true  },
+    { "nom": "Tailwind Releases", "url": "https://github.com/tailwindlabs/tailwindcss/releases.atom",  "famille": "officielle",  "interetCommercial": false },
+    { "nom": "Simon Willison",    "url": "https://simonwillison.net/atom/everything/",                 "famille": "auteur",      "interetCommercial": false },
+    { "nom": "Hacker News 200+",  "url": "https://hnrss.org/frontpage?points=200",                     "famille": "communaute",  "interetCommercial": false }
+  ]
+}

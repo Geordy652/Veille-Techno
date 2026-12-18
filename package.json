@@ -1,0 +1,18 @@
+{
+  "name": "agent-veille",
+  "version": "1.0.0",
+  "description": "Agent de veille technologique v1 : collecte RSS, tri et résumé par un modèle, garde-fous en code",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.ts",
+    "check-sources": "node src/check-sources.ts",
+    "cout": "node src/cout.ts",
+    "test": "node --test test/*.test.ts",
+    "demo": "node test/demo.ts"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

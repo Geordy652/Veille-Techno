@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "titre": "PostgreSQL 18.2 publiée : correctifs de sécurité",
+    "lien": "https://flux-a.test/postgresql-18-2",
+    "date": "2026-12-17",
+    "source": "PostgreSQL (test)",
+    "extrait": "Cette version corrige plusieurs failles de sécurité. Mise à jour recommandée pour toutes les versions 18.",
+    "interetCommercial": false,
+    "note": 4,
+    "raison": "Touche ta stack (PostgreSQL / sécurité / IA) d'après ton profil."
+  },
+  {
+    "id": 2,
+    "titre": "Vulnérabilité critique dans une bibliothèque PDF",
+    "lien": "https://flux-b.test/avis/pdf-lib",
+    "date": "2026-12-17",
+    "source": "CERT (test)",
+    "extrait": "Une faille permet l'exécution de code. Correctif disponible, mise à jour immédiate.",
+    "interetCommercial": false,
+    "note": 5,
+    "raison": "Touche ta stack (PostgreSQL / sécurité / IA) d'après ton profil."
+  },
+  {
+    "id": 3,
+    "titre": "PostgreSQL 13 : fin de support",
+    "lien": "https://flux-a.test/postgresql-13-eol",
+    "date": "2026-12-16",
+    "source": "PostgreSQL (test)",
+    "extrait": "La version 13 ne recevra plus de correctifs. Migrez vers une version supportée.",
+    "interetCommercial": false,
+    "note": 5,
+    "raison": "Touche ta stack (PostgreSQL / sécurité / IA) d'après ton profil."
+  },
+  {
+    "id": 4,
+    "titre": "Laravel 9 vient de sortir",
+    "lien": "https://flux-c.test/laravel-9",
+    "date": "2026-12-16",
+    "source": "Blog dev (test)",
+    "extrait": "Nouveautés de Laravel pour les développeurs PHP.",
+    "interetCommercial": false,
+    "note": 0,
+    "raison": "Sujet peu lié à ton profil."
+  },
+  {
+    "id": 5,
+    "titre": "Les 5 meilleurs hébergeurs pour votre appli",
+    "lien": "https://flux-d.test/meilleur-hebergeur",
+    "date": "2026-12-16",
+    "source": "Éditeur (test)",
+    "extrait": "Notre hébergeur est le meilleur choix, bien sûr.",
+    "interetCommercial": true,
+    "note": 0,
+    "raison": "Sujet peu lié à ton profil."
+  },
+  {
+    "id": 6,
+    "titre": "Retour d'expérience : pgvector en production",
+    "lien": "https://flux-c.test/pgvector-prod",
+    "date": "2026-12-15",
+    "source": "Blog dev (test)",
+    "extrait": "Une équipe raconte 12 mois de RAG avec pgvector sur PostgreSQL : index, coûts, pièges.",
+    "interetCommercial": false,
+    "note": 4,
+    "raison": "Touche ta stack (PostgreSQL / sécurité / IA) d'après ton profil."
+  },
+  {
+    "id": 7,
+    "titre": "Docker : nouvelle version de Compose",
+    "lien": "https://flux-d.test/compose-update",
+    "date": "2026-12-14",
+    "source": "Éditeur (test)",
+    "extrait": "Une mise à jour de Docker Compose avec des correctifs.",
+    "interetCommercial": true,
+    "note": 4,
+    "raison": "Touche ta stack (PostgreSQL / sécurité / IA) d'après ton profil."
+  }
+]

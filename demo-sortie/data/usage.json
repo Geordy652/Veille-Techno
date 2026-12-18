@@ -1,0 +1,8 @@
+{
+  "appels": 3,
+  "tokensEntree": 2130,
+  "tokensSortie": 427,
+  "modele": "modele-simule",
+  "baseUrl": "http://127.0.0.1:43591/v1",
+  "date": "2026-12-18T10:22:30.052Z"
+}
